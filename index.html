@@ -87,11 +87,8 @@
         </select>
 
         <label>Nama Pengacara</label><input type="text" id="pengacara" placeholder="Nama Murid / Guru">
-        <label>Ucapan Guru Besar</label><textarea id="gb" placeholder="..."></textarea>
-        <label>Ucapan GPK Pentadbiran</label><textarea id="gpk_admin" placeholder="..."></textarea>
-        <label>Ucapan GPK HEM</label><textarea id="gpk_hem" placeholder="..."></textarea>
-        <label>Ucapan GPK Kokurikulum</label><textarea id="gpk_koku" placeholder="..."></textarea>
-        <label>Ucapan Staf Lain</label><textarea id="staf_lain" placeholder="..."></textarea>
+        <label>Maklumat Penting</label><textarea id="maklumat_penting" placeholder="Masukkan maklumat atau perkara penting yang disampaikan oleh Guru Besar, PK1, PK HEM dan PK Kokurikulum..."></textarea>
+        <label>Hal-hal Lain</label><textarea id="hal_lain" placeholder="Masukkan perkara-perkara lain..."></textarea>
         
         <label>Disediakan Oleh</label>
         <select id="disediakan">
@@ -130,11 +127,8 @@
                 <tr><th>Kehadiran Guru/Staf</th><td id="pvStaf"></td></tr>
                 <tr><th>Tema Sivik</th><td id="pvTema"></td></tr>
                 <tr><th>Nama Pengacara</th><td id="pvPengacara"></td></tr>
-                <tr><th>Ucapan Guru Besar</th><td id="pvGB"></td></tr>
-                <tr><th>Ucapan GPK Pentadbiran</th><td id="pvGPKAdmin"></td></tr>
-                <tr><th>Ucapan GPK HEM</th><td id="pvGPKHEM"></td></tr>
-                <tr><th>Ucapan GPK Kokurikulum</th><td id="pvGPKKoku"></td></tr>
-                <tr><th>Ucapan Staf Lain</th><td id="pvStafLain"></td></tr>
+                <tr><th>Maklumat Penting</th><td id="pvMaklumatPenting"></td></tr>
+                <tr><th>Hal-hal Lain</th><td id="pvHalLain"></td></tr>
                 <tr><th>Disediakan Oleh</th><td id="pvDisediakan"></td></tr>
                 <tr><th>Disahkan Oleh</th><td><strong>KATHERINE HII SUH YIING</strong><br>Guru Besar SJK(C) Chung Hua Tatau</td></tr>
             </table>
@@ -268,11 +262,8 @@
         document.getElementById('pvMasa').innerText = document.getElementById('masa').value || '-';
         document.getElementById('pvTema').innerText = document.getElementById('tema').value || '-';
         document.getElementById('pvPengacara').innerText = document.getElementById('pengacara').value || '-';
-        document.getElementById('pvGB').innerText = document.getElementById('gb').value || '-';
-        document.getElementById('pvGPKAdmin').innerText = document.getElementById('gpk_admin').value || '-';
-        document.getElementById('pvGPKHEM').innerText = document.getElementById('gpk_hem').value || '-';
-        document.getElementById('pvGPKKoku').innerText = document.getElementById('gpk_koku').value || '-';
-        document.getElementById('pvStafLain').innerText = document.getElementById('staf_lain').value || '-';
+        document.getElementById('pvMaklumatPenting').innerText = document.getElementById('maklumat_penting').value || '-';
+        document.getElementById('pvHalLain').innerText = document.getElementById('hal_lain').value || '-';
         document.getElementById('pvDisediakan').innerText = document.getElementById('disediakan').value || '-';
         
         const sel = Array.from(selectStaf.selectedOptions).map(o => o.value);
